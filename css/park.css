@@ -71,6 +71,7 @@ kbd { display: inline-block; min-width: 2em; margin-right: 4px; padding: 4px 7px
   .leaflet li:nth-child(3) { border-bottom-width: 3px; }
   .devices ul { gap: 28px 16px; }
   .devices h3 { font-size: 1.25rem; }
-  .seal { width: 118px; }
+  /* 좁은 화면에서는 도장 옆에 글을 끼우지 않는다. */
+  .seal { float: none; width: 118px; margin-inline: auto; }
   .seal span { font-size: 1.8rem; }
 }
