@@ -45,6 +45,7 @@ td ul { display: grid; gap: 6px; margin-bottom: 8px; padding-left: 1.1em; list-s
 .two { display: grid; grid-template-columns: 1fr 1fr; gap: 28px clamp(32px, 6vw, 88px); }
 .two > h2 { grid-column: 1 / -1; }
 .two div > h2:not(:first-child) { margin-top: 34px; }
+.two div > ul { display: grid; gap: 8px; margin: 10px 0 14px; padding-left: 1.1em; list-style: square; }
 .two dl { display: grid; grid-template-columns: auto 1fr; gap: 6px 18px; margin: 16px 0 0; }
 .two dd { margin: 0; }
 /* 연락처. 글은 그대로 두고 누르는 곳만 손가락에 맞게 넓힌다. */
