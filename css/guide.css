@@ -1,0 +1,70 @@
+/* 설치하는 법, 보호자 안내, 개인정보 처리방침: 그 게임의 종이 한 장. 읽는 것이 먼저다.
+   종이와 배경의 색은 look_<게임>.css가 --ground, --sheet, --frame, --cell, --rule, --notice로 정한다. */
+:root { --go: #0b7a48; --edge: clamp(12px, 4vw, 64px); --inside: clamp(18px, 5vw, 72px); }
+/* flow-root가 없으면 종이의 위쪽 여백이 body까지 밀어 띠가 제목을 덮는다. */
+body { display: flow-root; color: var(--ink); background: var(--ground); font-size: 1.08rem; line-height: 1.7; }
+main { position: relative; width: calc(100% - 2 * var(--edge)); max-width: 1240px; margin: 104px auto 0; padding: clamp(34px, 6vw, 72px) var(--inside) clamp(44px, 7vw, 84px); background: var(--sheet); border: var(--frame); }
+.foot { width: calc(100% - 2 * var(--edge)); max-width: 1240px; margin: auto; padding-inline: 0; }
+h1 { font: 400 clamp(3rem, 8vw, 6.4rem)/1 var(--sign); }
+h2 { font: 400 clamp(1.7rem, 3.2vw, 2.4rem)/1.2 var(--sign); }
+h3 { font: 400 1.5rem/1.25 var(--sign); }
+.lead { margin-top: 14px; max-width: 32em; font-size: 1.2rem; }
+section { margin-top: clamp(48px, 7vw, 84px); }
+section p { max-width: 40em; }
+h2 + p, h3 + p, p + p { margin-top: 0.7em; }
+a { color: inherit; text-underline-offset: 4px; text-decoration-thickness: 2px; }
+code { font: 500 0.95rem/1.5 ui-monospace, Menlo, Consolas, monospace; overflow-wrap: anywhere; }
+
+.warning { padding: 26px clamp(20px, 4vw, 44px) 30px; background: var(--notice); border: 4px solid var(--ink); }
+.note { margin-top: 8px; }
+
+.kids ul { display: grid; gap: 10px; margin-top: 14px; max-width: 40em; font-size: 1.22rem; line-height: 1.55; }
+.kids li { padding-left: 1.3em; text-indent: -1.3em; }
+.kids li::before { content: ""; display: inline-block; width: 0.55em; height: 0.55em; margin-right: 0.75em; background: var(--ink); }
+
+table { width: 100%; margin: 20px 0 18px; border-collapse: collapse; background: var(--cell); border: 4px solid var(--ink); }
+th, td { padding: 14px 18px 12px; text-align: left; vertical-align: top; border-bottom: 2px solid var(--rule); line-height: 1.6; }
+thead th { font: 400 1.25rem/1.2 var(--sign); color: #fff; background: var(--ink); }
+tbody th { width: 11em; font: 400 1.25rem/1.35 var(--sign); }
+tbody td:nth-child(2) { width: 34%; }
+td ul { display: grid; gap: 6px; margin-bottom: 8px; padding-left: 1.1em; list-style: square; }
+
+/* 순서가 있는 다섯 걸음 */
+.steps { display: grid; grid-template-columns: repeat(5, 1fr); gap: 40px 22px; margin-top: 30px; counter-reset: step; }
+.steps li { counter-increment: step; }
+.steps svg { display: block; width: 100%; max-width: 200px; margin: 0 auto 16px; }
+.steps h3::before { content: counter(step) ". "; }
+.steps h3 { min-height: 2.5em; }
+.steps p { font-size: 1rem; line-height: 1.6; }
+.steps .last { outline: 5px solid var(--go); outline-offset: 10px; background: #dff2e7; }
+.line { fill: none; stroke: #24131f; stroke-width: 6; stroke-linecap: round; stroke-linejoin: round; }
+.line.thin { stroke-width: 4; }
+.text { fill: none; stroke: #7d859c; stroke-width: 6; stroke-linecap: round; }
+.go { fill: var(--go); stroke: #24131f; stroke-width: 4; }
+
+.two { display: grid; grid-template-columns: 1fr 1fr; gap: 28px clamp(32px, 6vw, 88px); }
+.two > h2 { grid-column: 1 / -1; }
+.two div > h2:not(:first-child) { margin-top: 34px; }
+.two dl { display: grid; grid-template-columns: auto 1fr; gap: 6px 18px; margin: 16px 0 0; }
+.two dd { margin: 0; }
+.two dl + p { margin-top: 16px; }
+
+.none { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 18px; }
+.none li { padding: 9px 18px 5px; font: 400 1.35rem/1.25 var(--sign); text-decoration: line-through; text-decoration-thickness: 3px; text-decoration-color: #d23a30; background: var(--cell); border: 3px solid var(--ink); }
+
+@media (max-width: 1099px) {
+  .steps { grid-template-columns: 1fr; gap: 30px; }
+  .steps li { display: grid; grid-template-columns: 132px 1fr; column-gap: 24px; grid-template-rows: auto 1fr; }
+  .steps svg { grid-row: 1 / 3; margin: 0; }
+  .steps h3 { min-height: 0; margin-bottom: 6px; }
+}
+@media (max-width: 859px) {
+  .two { grid-template-columns: 1fr; }
+  thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  table, tbody, tr, tbody th, td { display: block; }
+  tbody th, tbody td:nth-child(2) { width: auto; }
+  tbody th, td { border: 0; padding: 4px 16px; }
+  tr { padding: 14px 0 12px; border-bottom: 2px solid var(--rule); }
+  td::before { content: attr(data-label); display: block; font: 400 1.05rem/1.4 var(--sign); color: #5b6380; }
+}
+@media (max-width: 480px) { .steps li { grid-template-columns: 96px 1fr; column-gap: 16px; } }

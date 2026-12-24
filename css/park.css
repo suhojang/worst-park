@@ -1,0 +1,76 @@
+/* 최악의 놀이공원: 끝까지 진지한 탑승 안전 안내서. 굵은 선, 어긋난 인쇄, 좌석 앞주머니에 꽂힌 그 종이. */
+:root { --park-ink: #2b1d38; --paper: #f8f8f2; --yellow: #ffc834; --violet: #7b61d9; --red: #d93420; --teal: #45cdbb; --green: #0d9a57; --edge: clamp(20px, 5vw, 80px); }
+body { color: var(--park-ink); background: var(--yellow); }
+section { padding: clamp(56px, 8vw, 110px) var(--edge); }
+h2 { font: 400 clamp(2.1rem, 4.6vw, 3.6rem)/1.1 var(--sign); }
+h3 { font: 400 1.5rem/1.2 var(--sign); }
+kbd { display: inline-block; min-width: 2em; margin-right: 4px; padding: 4px 7px 1px; font: 400 1.05rem/1.2 var(--sign); text-align: center; background: var(--paper); border: 2px solid var(--park-ink); border-bottom-width: 5px; }
+
+.cover { display: grid; grid-template-columns: minmax(300px, 5fr) 7fr; gap: 18px clamp(28px, 5vw, 80px); align-content: center; min-height: 100vh; min-height: 100svh; padding-block: 120px 60px;
+  background: url("../img/park/wheel.webp") 2% 100% / auto 72% no-repeat, url("../img/park/coaster.webp") 104% 100% / auto 66% no-repeat; }
+.sign { justify-self: start; background: var(--paper); border: 5px solid var(--park-ink); box-shadow: 9px 9px 0 var(--violet); }
+.sign p { display: flex; justify-content: center; align-items: center; gap: 10px; padding: 9px 20px 6px; font: 400 1.35rem/1.2 var(--sign); color: var(--paper); background: var(--park-ink); }
+.sign b { min-width: 1.8em; font-weight: 400; text-align: center; color: var(--park-ink); background: var(--paper); }
+.sign h1 { padding: 20px 28px 10px; font: 400 clamp(3.3rem, 6.6vw, 6.6rem)/1 var(--sign); max-width: 5em; }
+.subtitle { align-self: end; margin-top: 16px; font: 400 clamp(1.6rem, 2.6vw, 2.2rem)/1.15 var(--sign); }
+.lead { max-width: 25em; font-size: 1.1rem; }
+.cover > :not(.clip) { grid-column: 1; }
+.cover .clip { --clip-ink: var(--park-ink); --clip-paper: var(--paper); grid-column: 2; grid-row: 1 / 4; align-self: center; border: 5px solid var(--park-ink); box-shadow: 9px 9px 0 var(--red); }
+
+/* 접었다 편 네 칸짜리 종이. 순서대로 읽는 것이라 번호를 붙인다. */
+.leaflet { background: var(--teal); }
+.leaflet ol { display: grid; grid-template-columns: 1fr 1fr; margin-top: 32px; background: var(--paper); border: 5px solid var(--park-ink); box-shadow: 9px 9px 0 var(--park-ink); counter-reset: step; }
+.leaflet li { position: relative; counter-increment: step; border: 0 dashed #2b1d3866; }
+.leaflet li:nth-child(odd) { border-right-width: 3px; }
+.leaflet li:nth-child(-n + 2) { border-bottom-width: 3px; }
+.leaflet li::before { content: counter(step); position: absolute; top: 0; left: 0; min-width: 1.7em; padding: 8px 0 3px; font: 400 2.2rem/1 var(--sign); text-align: center; color: var(--paper); background: var(--park-ink); }
+.leaflet img { width: 100%; border-bottom: 5px solid var(--park-ink); }
+.leaflet p { padding: 18px 22px 20px; font-size: 1.1rem; }
+
+.devices { background: var(--violet); color: #fff; }
+.devices h2 + p { margin-top: 12px; }
+.devices ul { display: grid; grid-template-columns: repeat(4, 1fr); gap: 34px 26px; margin-top: 34px; }
+.devices li { display: grid; grid-template-rows: auto auto 1fr auto; }
+.devices img { width: 100%; border: 5px solid var(--park-ink); box-shadow: 7px 7px 0 var(--park-ink); }
+.devices h3 { margin: 20px 0 4px; }
+.devices details { margin-top: 8px; }
+.devices summary { width: max-content; min-height: 44px; padding: 11px 14px 6px; font: 400 1.1rem/1.2 var(--sign); color: var(--park-ink); background: var(--yellow); border: 3px solid var(--park-ink); cursor: pointer; }
+.devices summary:hover { background: #ffdb78; }
+.devices details[open] { padding-bottom: 6px; }
+.devices details[open] summary { margin-bottom: 8px; }
+
+.share { display: grid; grid-template-columns: 1fr 1.15fr; gap: 32px clamp(28px, 5vw, 80px); align-items: center; }
+.share p { margin-top: 12px; }
+.share h3 { margin-top: 30px; }
+.share > img { border: 5px solid var(--park-ink); box-shadow: 9px 9px 0 var(--violet); }
+
+/* 내려받기도 점검표다 */
+.get { background: var(--teal); }
+.sheet { position: relative; max-width: 860px; margin: auto; padding: 0 clamp(18px, 4vw, 40px) 30px; background: var(--paper); border: 5px solid var(--park-ink); box-shadow: 9px 9px 0 var(--red); }
+.sheet h2 { margin-inline: calc(clamp(18px, 4vw, 40px) * -1); padding: 18px clamp(18px, 4vw, 40px) 10px; font-size: clamp(1.7rem, 3.4vw, 2.5rem); color: var(--paper); background: var(--park-ink); }
+.sheet > * + * { margin-top: 20px; }
+.seal { float: right; display: grid; place-content: center; justify-items: center; width: 148px; aspect-ratio: 1; margin-left: 20px; font-size: 0.9rem; line-height: 1.2; color: var(--green); border: 7px double; border-radius: 50%; rotate: 9deg; }
+.seal span { font: 400 2.2rem/1.1 var(--sign); }
+.seal.waiting { color: #8a5a00; }
+.seal.waiting span { font-size: 1.7rem; }
+.get .button { color: #fff; background: var(--red); border: 4px solid var(--park-ink); box-shadow: 6px 6px 0 var(--park-ink); }
+.get .button.play { color: var(--park-ink); background: var(--yellow); }
+.get .button:hover { translate: 2px 2px; box-shadow: 4px 4px 0 var(--park-ink); }
+.get a:not(.button) { color: inherit; }
+.get .help { clear: right; }
+
+@media (max-width: 1099px) { .devices ul { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 859px) {
+  .cover { grid-template-columns: 1fr; min-height: 0; padding-block: 136px 48px; background-size: auto 40%, auto 36%; }
+  .cover .clip { grid-column: 1; grid-row: auto; }
+  .share { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 599px) {
+  .leaflet ol { grid-template-columns: 1fr; }
+  .leaflet li { border-right-width: 0 !important; }
+  .leaflet li:nth-child(3) { border-bottom-width: 3px; }
+  .devices ul { gap: 28px 16px; }
+  .devices h3 { font-size: 1.25rem; }
+  .seal { width: 118px; }
+  .seal span { font-size: 1.8rem; }
+}

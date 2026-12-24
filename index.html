@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>최악의 놀이공원</title>
+<meta name="description" content="함정을 숨긴 놀이기구를 만들어 친구를 태운다. 단, 내가 먼저 살아서 내려와야 문이 열리는 게임입니다.">
+<meta name="theme-color" content="#ffc834">
+<link rel="icon" href="img/park/icon.webp">
+<link rel="preload" href="fonts/do_hyeon.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/park.css">
+<link rel="stylesheet" href="css/look_park.css">
+<script src="js/clip.js" defer></script>
+</head>
+<body class="front">
+<header class="bar">
+  <nav aria-label="안내">
+    <a href="install/">설치하는 법</a>
+    <a href="parents/">보호자 안내</a>
+  </nav>
+</header>
+
+<main>
+  <section class="cover">
+    <div class="sign">
+      <p>무사고 <b>0</b> 일째</p>
+      <h1>최악의 놀이공원</h1>
+    </div>
+    <p class="subtitle">탑승 안전 안내서</p>
+    <p class="lead">저희 공원을 찾아 주셔서 감사합니다. 놀이기구는 모두 손님이 손님을 위해 만들었습니다. 어디가 위험한지는 만든 손님만 압니다.</p>
+    <figure class="clip">
+      <video src="video/worst-park.mp4" poster="img/park/clip_poster.webp" width="1600" height="720" controls muted loop playsinline preload="none" aria-label="놀이기구에 함정을 놓고, 손님들이 줄줄이 속아 떨어지고, 안전 점검표에 합격이 찍히는 게임 화면"></video>
+      <figcaption>
+        <p>검사 로봇이 게임하는 화면을 그대로 녹화했습니다.</p>
+        <div class="clip-buttons" hidden><button class="clip-play" type="button">멈추기</button><button class="clip-sound" type="button">소리 켜기</button></div>
+      </figcaption>
+    </figure>
+  </section>
+
+  <section class="leaflet" aria-labelledby="ride">
+    <h2 id="ride">탑승 순서</h2>
+    <ol>
+      <li><img src="img/park/shot_ride.webp" width="960" height="432" alt="" loading="lazy"><p>오른쪽 출구까지 걸어가시면 됩니다. 쉬워 보입니다.</p></li>
+      <li><img src="img/park/shot_fallen.webp" width="960" height="432" alt="" loading="lazy"><p>떨어지셨다면 당황하지 마시고 「복수하기」⁠를 눌러 주십시오.</p></li>
+      <li><img src="img/park/shot_placing.webp" width="960" height="432" alt="" loading="lazy"><p>같은 놀이기구에 함정 셋을 놓으십시오. 그리고 직접 타서 살아 내려오셔야 문이 열립니다.</p></li>
+      <li><img src="img/park/shot_watching.webp" width="960" height="432" alt="" loading="lazy"><p>다음 손님 열 분이 타십니다. 편히 구경하십시오.</p></li>
+    </ol>
+  </section>
+
+  <section class="devices" aria-labelledby="devices">
+    <h2 id="devices">안전 시설 여덟 가지</h2>
+    <p>모든 시설에는 알아챌 수 있는 작은 티가 하나씩 있습니다. 손님께는 알려 드리지 않습니다.</p>
+    <ul>
+      <li><img src="img/park/card_vanish_floor.webp" width="308" height="208" alt="" loading="lazy"><h3>사라지는 바닥</h3><p>밟으면 곧 없어집니다.</p><details><summary>직원만 보기</summary>나사 하나가 빠져 있다.</details></li>
+      <li><img src="img/park/card_fake_exit.webp" width="308" height="208" alt="" loading="lazy"><h3>가짜 출구</h3><p>들어가면 문이 넘어지고 떨어집니다.</p><details><summary>직원만 보기</summary>간판의 글자를 천천히 읽는다.</details></li>
+      <li><img src="img/park/card_back_chair.webp" width="308" height="208" alt="" loading="lazy"><h3>거꾸로 의자</h3><p>앉은 사람을 뒤로 데려갑니다.</p><details><summary>직원만 보기</summary>의자에 바퀴가 달려 있다.</details></li>
+      <li><img src="img/park/card_bounce_floor.webp" width="308" height="208" alt="" loading="lazy"><h3>튀어 오르는 바닥</h3><p>생각보다 높이 띄웁니다.</p><details><summary>직원만 보기</summary>틈으로 용수철이 보인다.</details></li>
+      <li><img src="img/park/card_late_sign.webp" width="308" height="208" alt="" loading="lazy"><h3>늦은 간판</h3><p>지나간 뒤에 떨어져 돌아갈 길을 막습니다.</p><details><summary>직원만 보기</summary>한쪽 줄이 풀리고 있다.</details></li>
+      <li><img src="img/park/card_reverse_fog.webp" width="308" height="208" alt="" loading="lazy"><h3>반대 안개</h3><p>안에서는 왼쪽과 오른쪽이 바뀝니다.</p><details><summary>직원만 보기</summary>기계의 글자가 뒤집혀 있다.</details></li>
+      <li><img src="img/park/card_runaway_panel.webp" width="308" height="208" alt="" loading="lazy"><h3>도망가는 발판</h3><p>뛰어오르면 한 칸 물러납니다.</p><details><summary>직원만 보기</summary>발판에 발이 있다.</details></li>
+      <li><img src="img/park/card_kind_staff.webp" width="308" height="208" alt="" loading="lazy"><h3>친절한 직원</h3><p>화살표로 길을 알려 드립니다. 가끔은 맞습니다.</p><details><summary>직원만 보기</summary>직원의 눈을 본다.</details></li>
+    </ul>
+  </section>
+
+  <section class="share" aria-labelledby="share">
+    <div>
+      <h2 id="share">친구에게 넘기기</h2>
+      <p>놀이기구 하나는 짧은 코드가 됩니다. 코드에는 놀이기구 번호와 함정 자리만 들어 있어 글이나 사진은 넣을 수 없습니다.</p>
+      <p>친구가 살아서 내려오면 함정을 바꿔 돌려보낼 수 있습니다. 그때부터는 친구 잘못입니다.</p>
+      <h3>타는 법</h3>
+      <p>휴대폰과 태블릿은 화면 아래 화살표 단추로 걷고 뜁니다. 컴퓨터는 <kbd>A</kbd><kbd>D</kbd> 또는 방향키로 걷고 <kbd>스페이스</kbd>로 뜁니다.</p>
+    </div>
+    <img src="img/park/shot_report.webp" width="960" height="432" alt="게임의 안전 점검표 화면. 떨어진 손님 수와 합격 도장, 친구에게 보낼 코드가 적혀 있다" loading="lazy">
+  </section>
+
+  <section class="get" id="get" aria-labelledby="get-title">
+    <div class="sheet">
+      <h2 id="get-title">안드로이드 앱 점검표</h2>
+      <p class="seal waiting"><span>점검 중</span></p>
+      <p>안드로이드 앱은 준비 중입니다. 다 만들면 여기에서 내려받으실 수 있습니다.</p>
+      <p class="buttons">
+      </p>
+      <p class="help"><a href="install/">설치하는 법</a>을 먼저 읽어 주십시오. 어린 손님은 보호자와 함께 설치해 주십시오. 이 문장은 진짜입니다.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <nav class="others" aria-label="다른 게임">
+    <a href="https://suhojang.github.io/midnight-rules/"><img src="img/others/midnight-rules.webp" width="96" height="96" alt="" loading="lazy"><b>자정의 교칙</b> <span>하나 되찾을 때마다 교칙이 하나씩 늘어나는 밤의 학교</span></a>
+    <a href="https://suhojang.github.io/half-monsters/"><img src="img/others/half-monsters.webp" width="96" height="96" alt="" loading="lazy"><b>반반 괴물 쟁탈전</b> <span>냉장고 앞쪽에 오리 뒤쪽을 붙이는 90초</span></a>
+  </nav>
+  <nav class="links" aria-label="이 홈페이지">
+    <a href="install/">설치하는 법</a>
+    <a href="parents/">보호자 안내</a>
+    <a href="privacy/">개인정보 처리방침</a>
+  </nav>
+</footer>
+</body>
+</html>

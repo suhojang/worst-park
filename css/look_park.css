@@ -1,0 +1,7 @@
+/* 최악의 놀이공원의 띠와 종이. 안내 쪽도 좌석 앞주머니에 꽂힌 안전 안내서다. */
+:root { --ink: #2b1d38; --ground: #ffc834; --sheet: #f8f8f2; --frame: 5px solid var(--ink); --cell: #fff; --rule: #c9c3d2; --notice: #ffc834; }
+.bar { color: #f8f8f2; background: var(--ink); }
+.front .bar { justify-content: flex-end; }
+.guide main { box-shadow: 9px 9px 0 #7b61d9; }
+.front .foot { color: #f8f8f2; background: var(--ink); }
+.guide .foot { padding-top: 40px; color: var(--ink); }
