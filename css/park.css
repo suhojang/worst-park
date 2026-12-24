@@ -27,6 +27,8 @@ kbd { display: inline-block; min-width: 2em; margin-right: 4px; padding: 4px 7px
 .leaflet img { width: 100%; border-bottom: 5px solid var(--park-ink); }
 .leaflet p { padding: 18px 22px 20px; font-size: 1.1rem; }
 
+.leaflet .again { width: fit-content; margin: 44px auto 0; padding: 18px 26px 15px; max-width: 46em; color: var(--park-ink); background: var(--yellow); border: 5px solid var(--park-ink); font-size: 1.12rem; line-height: 1.55; }
+.again b { display: block; font: 400 1.4rem/1.3 var(--sign); }
 .moon { display: grid; grid-template-columns: 1fr 1.15fr; gap: 28px clamp(28px, 5vw, 80px); align-items: center; background: #2f2a63; color: #fff; }
 .moon h3 { margin: 22px 0 8px; font-size: clamp(1.5rem, 2.6vw, 2rem); color: var(--yellow); }
 .moon blockquote { width: fit-content; margin: 18px 0; padding: 12px 18px 9px; font: 400 1.3rem/1.3 var(--sign); color: var(--park-ink); background: var(--paper); border: 4px solid var(--park-ink); box-shadow: 6px 6px 0 var(--park-ink); }
