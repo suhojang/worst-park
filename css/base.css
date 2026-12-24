@@ -78,6 +78,10 @@ body { position: relative; overflow-x: clip; }
 .get dl { display: grid; grid-template-columns: auto 1fr; gap: 4px 18px; }
 .get dt { white-space: nowrap; }
 .get dd { margin: 0; overflow-wrap: anywhere; }
+.news { padding: 14px 18px 16px; border: 3px solid currentColor; border-radius: inherit; }
+.news h3 { font-size: 1.25rem; }
+.news ul { display: grid; gap: 4px; margin: 8px 0 10px; padding-left: 1.1em; list-style: square; }
+.news a { display: inline-block; padding: 10px 0; margin: -10px 0; }
 .get .buttons { display: flex; flex-wrap: wrap; gap: 12px 16px; }
 .button { display: inline-flex; align-items: center; justify-content: center; min-height: 56px; padding: 6px 26px 2px; color: inherit; font: 400 1.4rem/1.15 var(--sign); text-align: center; text-decoration: none; }
 @media (max-width: 480px) { .button { width: 100%; } }
