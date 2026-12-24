@@ -12,6 +12,7 @@ h3 { font: 400 1.5rem/1.25 var(--sign); }
 section { margin-top: clamp(48px, 7vw, 84px); }
 section p { max-width: 40em; }
 h2 + p, h3 + p, p + p { margin-top: 0.7em; }
+p + h3 { margin-top: 1.5em; }
 a { color: inherit; text-underline-offset: 4px; text-decoration-thickness: 2px; }
 code { font: 500 0.95rem/1.5 ui-monospace, Menlo, Consolas, monospace; overflow-wrap: anywhere; }
 

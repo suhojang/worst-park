@@ -46,6 +46,14 @@ kbd { display: inline-block; min-width: 2em; margin-right: 4px; padding: 4px 7px
 .devices details[open] { padding-bottom: 6px; }
 .devices details[open] summary { margin-bottom: 8px; }
 
+/* 방 화면처럼 네 사람이 저마다의 색으로 나란히 선다. */
+.friends { display: grid; grid-template-columns: 1fr 1.15fr; gap: 28px clamp(28px, 5vw, 80px); align-items: center; background: var(--paper); }
+.friends p { margin-top: 12px; }
+.friends ul { display: grid; grid-area: 1 / 2 / 3 / 3; grid-template-columns: repeat(4, 1fr); gap: 3px; background: var(--park-ink); border: 5px solid var(--park-ink); box-shadow: 9px 9px 0 var(--violet); }
+.friends li { padding: 18px 4px 12px; font: 400 1.15rem/1.2 var(--sign); text-align: center; background: var(--yellow); }
+.friends li img { width: 100%; max-width: 132px; margin: 0 auto 8px; border-bottom: 4px solid var(--park-ink); }
+.friends a { color: inherit; }
+
 .share { display: grid; grid-template-columns: 1fr 1.15fr; gap: 32px clamp(28px, 5vw, 80px); align-items: center; }
 .share p { margin-top: 12px; }
 .share h3 { margin-top: 30px; }
@@ -71,7 +79,8 @@ kbd { display: inline-block; min-width: 2em; margin-right: 4px; padding: 4px 7px
 @media (max-width: 859px) {
   .cover { grid-template-columns: 1fr; min-height: 0; padding-block: 136px 48px; background-size: auto 40%, auto 36%; }
   .cover .clip { grid-column: 1; grid-row: auto; }
-  .share, .moon { grid-template-columns: minmax(0, 1fr); }
+  .share, .moon, .friends { grid-template-columns: minmax(0, 1fr); }
+  .friends ul { grid-area: auto; }
 }
 @media (max-width: 599px) {
   .leaflet ol { grid-template-columns: 1fr; }
